@@ -2,7 +2,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { UserPlus, LogIn, Lock, LayoutDashboard, BrainCircuit } from 'lucide-react';
-import { Player } from '../types';
+import { Player } from './types';
 
 interface Props {
   isAdmin: boolean;
