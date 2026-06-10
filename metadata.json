@@ -1,0 +1,5 @@
+{
+  "name": "Football Player Performance Prediction System",
+  "description": "An AI-powered system to register football players, track their performance metrics, and use Gemini AI to predict future performance scores and categories based on historical statistics.",
+  "requestFramePermissions": []
+}
