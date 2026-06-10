@@ -6,9 +6,9 @@ import {
   Radar, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, 
   ResponsiveContainer 
 } from 'recharts';
-import { Player, Prediction, PerformanceCategory, Position, InjuryHistory } from '../types';
-import { store } from '../store';
-import { predictPlayerPerformance } from '../geminiService';
+import { Player, Prediction, PerformanceCategory, Position, InjuryHistory } from './types';
+import { store } from './store';
+import { predictPlayerPerformance } from './geminiService';
 
 interface Props {
   activeUser: Player | null;

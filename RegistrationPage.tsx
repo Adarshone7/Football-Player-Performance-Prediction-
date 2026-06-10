@@ -2,8 +2,8 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowLeft, UserPlus, ShieldCheck, Info } from 'lucide-react';
-import { Position, InjuryHistory, Player } from '../types';
-import { store } from '../store';
+import { Position, InjuryHistory, Player } from './types';
+import { store } from './store';
 
 const RegistrationPage: React.FC = () => {
   const navigate = useNavigate();

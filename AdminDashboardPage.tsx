@@ -16,8 +16,8 @@ import {
   Edit3
 } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell } from 'recharts';
-import { store } from '../store';
-import { Player, Prediction, Position } from '../types';
+import { store } from './store';
+import { Player, Prediction, Position } from './types';
 
 const AdminDashboardPage: React.FC = () => {
   const [players, setPlayers] = useState<Player[]>([]);

@@ -2,8 +2,8 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { LogIn, Lock, User, ArrowLeft } from 'lucide-react';
-import { store } from '../store';
-import { Player } from '../types';
+import { store } from './store';
+import { Player } from './types';
 
 interface Props {
   onLogin: (player: Player) => void;

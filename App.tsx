@@ -3,13 +3,13 @@ import React, { useState, useEffect } from 'react';
 import { HashRouter, Routes, Route, Link } from 'react-router-dom';
 import { LayoutDashboard, FileSearch, Home, LogIn, LogOut, Menu, X, PlusCircle, UserCircle } from 'lucide-react';
 
-import HomePage from './pages/HomePage';
-import RegistrationPage from './pages/RegistrationPage';
-import PlayerLoginPage from './pages/PlayerLoginPage';
-import PredictionFormPage from './pages/PredictionFormPage';
-import AdminLoginPage from './pages/AdminLoginPage';
-import AdminDashboardPage from './pages/AdminDashboardPage';
-import PredictionDetailsPage from './pages/PredictionDetailsPage';
+import HomePage from './HomePage';
+import RegistrationPage from './RegistrationPage';
+import PlayerLoginPage from './PlayerLoginPage';
+import PredictionFormPage from './PredictionFormPage';
+import AdminLoginPage from './AdminLoginPage';
+import AdminDashboardPage from './AdminDashboardPage';
+import PredictionDetailsPage from './PredictionDetailsPage';
 import { Player } from './types';
 
 const App: React.FC = () => {

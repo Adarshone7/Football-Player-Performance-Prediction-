@@ -1,8 +1,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { Search, Filter, Trash2, Edit3, User, Globe, Shield } from 'lucide-react';
-import { store } from '../store';
-import { Player, Position } from '../types';
+import { store } from './store';
+import { Player, Position } from './types';
 
 const RegisteredPlayersPage: React.FC = () => {
   const [players, setPlayers] = useState<Player[]>([]);

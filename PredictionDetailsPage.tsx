@@ -1,8 +1,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { Search, Filter, Eye, X, ChevronRight, Activity, Zap } from 'lucide-react';
-import { store } from '../store';
-import { Prediction, PerformanceCategory } from '../types';
+import { store } from './store';
+import { Prediction, PerformanceCategory } from './types';
 
 const PredictionDetailsPage: React.FC = () => {
   const [predictions, setPredictions] = useState<Prediction[]>([]);
